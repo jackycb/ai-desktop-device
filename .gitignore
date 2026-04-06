@@ -1,0 +1,38 @@
+# ==================== Secrets & Local Config ====================
+# Server environment config (contains API keys)
+server/.env
+.server_secrets
+
+# Firmware local config (contains WiFi password, server IP)
+firmware/include/config_local.h
+
+# ==================== Python ====================
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.eggs/
+dist/
+build/
+.venv/
+venv/
+
+# ==================== Server ====================
+server/server.log
+server/nohup.out
+tts_test.wav
+
+# ==================== PlatformIO ====================
+firmware/.pio/
+firmware/.vscode/
+
+# ==================== OS ====================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# ==================== IDE ====================
+.idea/
+.vscode/
+*.code-workspace
